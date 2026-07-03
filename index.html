@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prompt Sprout</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+  </head>
+  <body>
+    <a class="skip-link is-hidden" id="skipLink" href="#generator">Skip to generator</a>
+
+    <main class="screen home-screen" id="homePage">
+      <section class="hero-screen" aria-labelledby="home-title">
+        <div class="brand-mark" aria-hidden="true">
+          <img src="assets/prompt-sprout.svg" alt="" />
+        </div>
+        <p class="eyebrow">Cute AI prompt builder</p>
+        <h1 id="home-title">Prompt Sprout</h1>
+        <p class="lede">
+          A friendly prompt generator for study, work, coding, writing, and
+          creative ideas.
+        </p>
+        <button class="primary wide-action" type="button" id="homeStartBtn">
+          Get Started
+        </button>
+      </section>
+    </main>
+
+    <main class="screen login-screen is-hidden" id="loginPage">
+      <section class="login-card" aria-labelledby="login-title">
+        <button class="text-button" type="button" id="backHomeBtn">Back</button>
+        <div class="brand-mark small" aria-hidden="true">
+          <img src="assets/prompt-sprout.svg" alt="" />
+        </div>
+        <p class="eyebrow">Sign in</p>
+        <h1 id="login-title">Use your Google account</h1>
+        <p class="lede">
+          Log in with Google to open your Prompt Sprout workspace.
+        </p>
+
+        <div id="googleButton" class="google-real-button"></div>
+        <button class="google-demo-button is-hidden" type="button" id="demoGoogleBtn">
+          <span class="google-icon" aria-hidden="true">G</span>
+          Continue with Google
+        </button>
+        <p class="hint" id="loginStatus" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <main class="screen welcome-screen is-hidden" id="welcomePage">
+      <section class="hero-screen" aria-labelledby="welcome-title">
+        <div class="brand-mark" aria-hidden="true">
+          <img src="assets/prompt-sprout.svg" alt="" />
+        </div>
+        <p class="eyebrow">Welcome</p>
+        <h1 id="welcome-title">Hi, <span id="welcomeName">creator</span></h1>
+        <p class="lede">
+          Your prompt workspace is ready. Start with a goal, choose a style, and
+          generate a prompt you can paste into any AI assistant.
+        </p>
+        <button class="primary wide-action" type="button" id="openAppBtn">
+          Start Generating
+        </button>
+        <button class="text-button center" type="button" id="welcomeSignOutBtn">
+          Sign out
+        </button>
+      </section>
+    </main>
+
+    <main class="app-shell is-hidden" id="appPage">
+      <header class="app-topbar" aria-label="App account">
+        <div class="mini-brand">
+          <img src="assets/prompt-sprout.svg" alt="" />
+          <span>Prompt Sprout</span>
+        </div>
+        <div class="account-pill">
+          <span id="userName">Signed in</span>
+          <button type="button" id="signOutBtn">Sign out</button>
+        </div>
+      </header>
+
+      <section class="intro" aria-labelledby="app-title">
+        <div class="intro-copy">
+          <p class="eyebrow">Prompt generator agent</p>
+          <h1 id="app-title">Prompt Sprout</h1>
+          <p class="lede">
+            Build clear, friendly AI prompts for school, work, coding, design,
+            research, writing, and everyday questions.
+          </p>
+        </div>
+
+        <div class="mascot-wrap" aria-hidden="true">
+          <img src="assets/prompt-sprout.svg" alt="" />
+        </div>
+      </section>
+
+      <section id="generator" class="workspace" aria-label="Prompt generator">
+        <form class="builder" id="promptForm">
+          <div class="toolbar" role="group" aria-label="Prompt type">
+            <button type="button" class="chip active" data-template="learning">
+              Learn
+            </button>
+            <button type="button" class="chip" data-template="writing">
+              Write
+            </button>
+            <button type="button" class="chip" data-template="coding">
+              Code
+            </button>
+            <button type="button" class="chip" data-template="business">
+              Work
+            </button>
+            <button type="button" class="chip" data-template="creative">
+              Create
+            </button>
+          </div>
+
+          <div class="field-grid">
+            <label>
+              <span>What do you want help with?</span>
+              <textarea
+                id="topic"
+                rows="4"
+                placeholder="Example: explain photosynthesis for a class presentation"
+                required
+              ></textarea>
+            </label>
+
+            <label>
+              <span>Who is it for?</span>
+              <input
+                id="audience"
+                type="text"
+                placeholder="Example: beginners, customers, my team"
+              />
+            </label>
+
+            <label>
+              <span>Tone</span>
+              <select id="tone">
+                <option>Friendly</option>
+                <option>Professional</option>
+                <option>Simple</option>
+                <option>Creative</option>
+                <option>Direct</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Output format</span>
+              <select id="format">
+                <option>Step-by-step guide</option>
+                <option>Short answer</option>
+                <option>Detailed plan</option>
+                <option>Table</option>
+                <option>Checklist</option>
+              </select>
+            </label>
+          </div>
+
+          <fieldset class="toggles">
+            <legend>Make it better</legend>
+            <label>
+              <input id="questions" type="checkbox" checked />
+              Allow up to 3 clarifying questions if needed
+            </label>
+            <label>
+              <input id="examples" type="checkbox" checked />
+              Include examples
+            </label>
+            <label>
+              <input id="constraints" type="checkbox" />
+              Add limits and assumptions
+            </label>
+          </fieldset>
+
+          <div class="actions">
+            <button class="primary" type="submit">Generate Prompt</button>
+            <button class="secondary" type="button" id="surpriseBtn">
+              Spark Idea
+            </button>
+          </div>
+        </form>
+
+        <aside class="output-panel" aria-labelledby="output-title">
+          <div class="output-heading">
+            <div>
+              <p class="eyebrow">Ready to use</p>
+              <h2 id="output-title">Generated prompt</h2>
+            </div>
+            <button class="icon-button" id="copyBtn" type="button" aria-label="Copy prompt">
+              Copy
+            </button>
+          </div>
+
+          <textarea
+            id="output"
+            aria-label="Generated prompt text"
+            spellcheck="true"
+          ></textarea>
+
+          <p class="hint" id="status" role="status" aria-live="polite">
+            Fill the fields, then generate a prompt.
+          </p>
+        </aside>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

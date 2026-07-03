@@ -1,0 +1,19 @@
+<svg width="420" height="420" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prompt Sprout mascot">
+  <rect x="76" y="86" width="268" height="256" rx="42" fill="#FFFDF8" stroke="#21302F" stroke-width="10"/>
+  <path d="M132 86C132 49 163 24 210 24C257 24 288 49 288 86" fill="#92D8BB"/>
+  <path d="M132 86C132 49 163 24 210 24C257 24 288 49 288 86" stroke="#21302F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M209 23C210 58 197 78 167 88" stroke="#23765E" stroke-width="9" stroke-linecap="round"/>
+  <path d="M212 23C210 58 224 78 254 88" stroke="#23765E" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="162" cy="188" r="18" fill="#21302F"/>
+  <circle cx="258" cy="188" r="18" fill="#21302F"/>
+  <circle cx="148" cy="225" r="18" fill="#F7A7B5"/>
+  <circle cx="272" cy="225" r="18" fill="#F7A7B5"/>
+  <path d="M176 238C192 256 229 256 244 238" stroke="#21302F" stroke-width="9" stroke-linecap="round"/>
+  <path d="M121 285H300" stroke="#21302F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M121 312H249" stroke="#21302F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M62 164C37 175 29 202 43 224C56 245 80 250 98 238" fill="#8CC7E8"/>
+  <path d="M62 164C37 175 29 202 43 224C56 245 80 250 98 238" stroke="#21302F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M358 164C383 175 391 202 377 224C364 245 340 250 322 238" fill="#F3C75D"/>
+  <path d="M358 164C383 175 391 202 377 224C364 245 340 250 322 238" stroke="#21302F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M149 370H271" stroke="#21302F" stroke-width="13" stroke-linecap="round"/>
+</svg>
